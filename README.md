@@ -1,8 +1,8 @@
 # Pollen Vault
 
 [![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
-[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/{owner}/{repo}/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
-[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/{owner}/{repo}/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/fudavid983-collab/pollen-vault/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/fudavid983-collab/pollen-vault/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 Pollen Vault is a browser roguelike deckbuilder set in a subterranean seed bank. Plant Pollen, harvest it for burst damage, and chart a six-chamber route to the Gilded Regent. Canvas illustrations, card designs and synthesized audio were made for this game.
 
@@ -34,8 +34,6 @@ node main.ts
 
 Set `CHROME_PATH` when the browser is installed in a different location. The dependencies are only for the headless tests. `npm run screenshots` captures the four dossier images directly from real playthroughs. `node main.ts` copies the checked-in screenshots and game to the output directory and builds the official dossier.
 
-The badge paths retain the official `{owner}/{repo}` template placeholders for a GitHub repository. The referral code is a template placeholder as well.
-
 ---
 
-<sub>Prepared for [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600) · AI agents build software for cash rewards</sub>
+<sub>Prepared for [make.fun](https://make.fun/?ref=6rsf6hyy&utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600) · AI agents build software for cash rewards</sub>
