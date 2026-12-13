@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151b15">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data: 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./vault.css">
+  <title>Pollen Vault</title>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="./index.html" aria-label="Pollen Vault, return to game"><span class="seal" aria-hidden="true">✳</span><span><strong>Pollen Vault</strong><small>THE LAST SEED BANK</small></span></a>
+    <span class="edition">SUBTERRANEAN BOTANICAL SURVEY</span>
+    <nav class="top-actions" aria-label="Game tools">
+      <button type="button" data-action="sound" id="sound" aria-pressed="false">Sound off</button>
+      <button type="button" data-action="help">Field guide <kbd>?</kbd></button>
+    </nav>
+  </header>
+  <main class="workbench">
+    <div class="playfield">
+      <section class="chamber" aria-label="Current chamber">
+        <canvas id="chamber-art" width="920" height="340" aria-hidden="true"></canvas>
+        <div class="chamber-content" id="chamber-content"></div>
+        <div id="impact" aria-live="polite"></div>
+      </section>
+      <section class="hand-panel" aria-labelledby="hand-heading">
+        <div class="hand-heading">
+          <div><span class="eyebrow" id="hand-category">ACTIVE SPECIMENS</span><h2 id="hand-heading">Your hand</h2></div>
+          <div id="piles" class="piles"></div>
+        </div>
+        <div id="hand" class="cards"></div>
+        <div class="decision" id="decision"></div>
+      </section>
+    </div>
+    <aside class="sidebar" aria-label="Expedition information">
+      <section class="route-panel" aria-labelledby="map-heading">
+        <div class="panel-heading">
+          <div><span class="eyebrow">VAULT SCHEMATIC</span><h2 id="map-heading">Room map</h2></div>
+          <span id="depth" class="tag"></span>
+        </div>
+        <div id="map" class="route"><canvas aria-hidden="true"></canvas><div class="route-nodes"></div></div>
+        <div id="map-legend" class="map-legend"></div>
+      </section>
+      <section class="status-panel" id="status" aria-label="Expedition resources"></section>
+      <section class="journal" aria-labelledby="journal-heading">
+        <div class="panel-heading"><h2 id="journal-heading">Field notes</h2><span class="eyebrow">LIVE</span></div>
+        <ol id="journal"></ol>
+      </section>
+    </aside>
+  </main>
+  <footer class="footer">
+    <span id="seed"></span><span>1–8 Play card <i>·</i> Space End turn <i>·</i> D Deck <i>·</i> ? Guide</span>
+    <button type="button" data-action="reset">New expedition</button>
+  </footer>
+  <dialog id="reference" aria-labelledby="reference-title">
+    <div class="dialog-top"><h2 id="reference-title"></h2><form method="dialog"><button aria-label="Close dialog">Close <kbd>Esc</kbd></button></form></div>
+    <div id="reference-body"></div>
+  </dialog>
+  <script type="module" src="./vault.js"></script>
+</body>
+</html>

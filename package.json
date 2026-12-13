@@ -1,0 +1,14 @@
+{
+  "name": "pollen-vault",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "play": "node tools/serve.mjs",
+    "test": "node tools/self-test.mjs --verify-only",
+    "screenshots": "node tools/self-test.mjs",
+    "pack-game": "node main.ts"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.2"
+  }
+}
